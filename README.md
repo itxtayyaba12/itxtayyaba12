@@ -1,53 +1,69 @@
-# 👋 Hi, This is Tayyaba Nawaz
+# Hi 👋, I'm Tayyaba Nawaz
 
-🎓 Computer Science Student
+### 💻 Frontend Developer | Computer Science Student
 
-💻 Aspiring Software Engineer
-
-🌱 Currently learning HTML, CSS, JavaScript, SQL and C++
+I'm a passionate BS Computer Science student from Pakistan who enjoys building responsive and user-friendly web applications. I love learning new technologies, solving problems, and creating projects that improve my development skills.
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-I am a passionate Computer Science student with a strong interest in Web Development and Software Engineering. I enjoy building responsive websites, solving programming problems, and continuously learning new technologies.
+- 🎓 BS Computer Science Student (2024–2028)
+- 🌱 Currently learning JavaScript and React.js
+- 💻 Interested in Frontend Development
+- 🔍 Looking for Remote Internship Opportunities
+- 📚 Always learning and improving my skills
 
 ---
 
 ## 🛠️ Skills
 
-- HTML5
-- CSS3
+### Programming Languages
+- C++
 - JavaScript
 - SQL
-- C++
+
+### Web Development
+- HTML5
+- CSS3
+- Responsive Design
+
+### Tools
+- Git
+- GitHub
+- VS Code
 
 ---
 
 ## 📂 Projects
 
-### 🌐 Personal Portfolio Website
-A responsive portfolio website built using HTML and CSS.
+### 📝 Notes App
+A responsive Notes Application with CRUD functionality, categories, search, and local storage.
 
-### 💊 Pharmacy Inventory Management System
-A university project developed using SQL, HTML and CSS.
+### 🌐 Portfolio Website
+A personal portfolio showcasing my projects, skills, and contact information.
+
+### 💊 Pharmacy Inventory Management
+A university practice project developed using HTML, CSS, and SQL.
 
 ### 🏦 Bank Management System
-A simple banking system developed in C++.
+A console-based banking application developed in C++.
 
 ---
 
-## 🌐 Portfolio Website
-
-👉 https://itxtayyaba12.github.io/tayyaba_portfolio/
-
----
-
-## 📫 Contact
+## 📫 Connect with Me
 
 📧 Email: tayyabanawazcheema@gmail.com
 
+💼 LinkedIn:
+https://linkedin.com/in/itxtayyabanawaz
+
+🌐 Portfolio:
+https://itxtayyaba12.github.io/tayyaba_portfolio/
+
 ---
+
+⭐ Thank you for visiting my profile.
 
 ## 📊 GitHub Stats
 
