@@ -6,12 +6,11 @@ I'm a passionate BS Computer Science student from Pakistan who enjoys building r
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 - 🎓 BS Computer Science Student (2024–2028)
 - 🌱 Currently learning JavaScript and React.js
 - 💻 Interested in Frontend Development
-- 🔍 Looking for Remote Internship Opportunities
 - 📚 Always learning and improving my skills
 
 ---
@@ -48,6 +47,9 @@ A university practice project developed using HTML, CSS, and SQL.
 
 ### 🏦 Bank Management System
 A console-based banking application developed in C++.
+
+###  E-commerece  Store
+A store developed for showcasing.
 
 ---
 
